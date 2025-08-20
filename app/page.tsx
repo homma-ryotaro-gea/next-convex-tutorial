@@ -1,10 +1,10 @@
 "use client";
 
-import { useConvexAuth, useMutation, useQuery } from "convex/react";
-import { api } from "../convex/_generated/api";
-import Link from "next/link";
 import { useAuthActions } from "@convex-dev/auth/react";
+import { useConvexAuth, useMutation, useQuery } from "convex/react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
+import { api } from "../convex/_generated/api";
 
 export default function Home() {
   return (
@@ -17,6 +17,17 @@ export default function Home() {
         <h1 className="text-4xl font-bold text-center">
           Convex + Next.js + Convex Auth
         </h1>
+        
+        {/* チャットアプリへのリンク */}
+        <div className="text-center">
+          <Link
+            href="/chat"
+            className="inline-block bg-blue-500 text-white px-6 py-3 rounded-lg hover:bg-blue-600 transition-colors text-lg font-medium"
+          >
+            🚀 チャットアプリを開く
+          </Link>
+        </div>
+        
         <Content />
       </main>
     </>
